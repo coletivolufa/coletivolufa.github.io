@@ -57,3 +57,9 @@ Tudo está no repositório dos vídeos, **`leoduartesouzabrasil-cell/meu-reposit
 - **Som:** rock sintetizado com a banda completa (bateria com viradas, baixo, duas guitarras, guitarra solo, sintetizador). A banda bate junto em cada carimbo. A voz sempre manda: a trilha fica cerca de 22 dB abaixo dela. Volume final perto de -14 LUFS.
 - **Fim:** todo vídeo termina com o logo O Camarada e os créditos de fotos e fontes.
 - **Fatos:** sempre conferidos em duas fontes, ou numa fonte primária; as imagens são de uso livre e vêm com crédito.
+
+## Economia de tokens (pedido do autor)
+- Respostas curtas, só o essencial; não repetir o que já foi dito.
+- Buscar com `grep` e ler só trechos; não abrir arquivos grandes inteiros.
+- Não usar subagentes sem o autor pedir.
+- Ver imagens só em folhas pequenas; não instalar conectores/MCP para "economizar" (só aumentam o contexto).
